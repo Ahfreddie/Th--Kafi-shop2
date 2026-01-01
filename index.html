@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Th@ Kafi Shop</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <!-- The header contains the title and introduction to give the initial feel of the cafe, will add navigation later -->
+      <div class="hero-content">
+        <h1>Th@ Kafi Shop</h1>
+        <p class="description">
+          A place to pause. Coffee is unhurried, shared in still moments and
+          gentle conversation. Simple ingredients, carefully brewed.
+        </p>
+      </div>
+    </header>
+    <main>
+      <div class="wrapper">
+        <section class="menu-items" aria-label="Coffee-menu">
+          <h2>Th@ Kaffe menu</h2>
+          <p>Coffee & fika classics</p>
+          <!-- all items are in cards containing name, price and story like description -->
+          <div class="card-container">
+            <article class="card">
+              <img
+                src="./images/Kaffe_brygg2.jpg"
+                alt="old coffee mug"
+                class="card-img focus-cup"
+              />
+              <hr class="card-divider" />
+              <h3 class="kafi">Kaffe Brygg</h3>
+              <p class="price">Price: <data value="45">45 kr</data></p>
+              <!-- data element added to improve accessibility -->
+              <p class="kafi-desc">
+                Freshly brewed, honest and familiar — the kind of coffee you
+                grow up with.
+              </p>
+            </article>
+            <article class="card">
+              <img
+                src="./images/lugn2.jpg"
+                alt="coffe mug on sunlight window"
+                class="card-img"
+              />
+              <hr class="card-divider" />
+              <h3 class="kafi">Latte Lugn</h3>
+              <p class="price">Price: <data value="65">65 kr</data></p>
+              <p class="kafi-desc">
+                Soft milk, gentle espresso, a moment to breathe and slow the
+                day.
+              </p>
+            </article>
+            <article class="card">
+              <img
+                src="./images/morgon2.jpg"
+                alt="steamy coffee mug and book"
+                class="card-img"
+              />
+              <hr class="card-divider" />
+              <h3 class="kafi">Cappuccino Morgon</h3>
+              <p class="price">Price: <data value="55">55 kr</data></p>
+              <p class="kafi-desc">
+                Balanced and bold, like a crisp northern morning.
+              </p>
+            </article>
+            <article class="card">
+              <img
+                src="./images/sno2.jpg"
+                alt="coffee mug in snow"
+                class="card-img"
+              />
+              <hr class="card-divider" />
+              <h3 class="kafi">Flat White Snö</h3>
+              <p class="price">Price: <data value="58">58 kr</data></p>
+              <p class="kafi-desc">
+                Smooth, velvety, and calm — quiet like falling snow.
+              </p>
+            </article>
+            <article class="card">
+              <img
+                src="./images/natt2.jpg"
+                alt="coffee mug in dim lit room"
+                class="card-img"
+              />
+              <hr class="card-divider" />
+              <h3 class="kafi">Espresso Natt</h3>
+              <p class="price">Price: <data value="40">40 kr</data></p>
+              <p class="kafi-desc">
+                Dark, intense, and thoughtful — best enjoyed in silence.
+              </p>
+            </article>
+            <article class="card">
+              <img
+                src="./images/kanel2.jpg"
+                alt="coffe mug with a branch of blown dandelion"
+                class="card-img top-focus"
+              />
+              <hr class="card-divider" />
+              <h3 class="kafi">Kanel Latte</h3>
+              <p class="price">Price: <data value="65">65 kr</data></p>
+              <p class="kafi-desc">
+                A hint of cinnamon warmth, inspired by cozy fika afternoons.
+              </p>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer>
+      <p>&copy; 2026 Th@ Kafi Shop</p>
+    </footer>
+  </body>
+</html>

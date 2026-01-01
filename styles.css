@@ -1,0 +1,145 @@
+body {
+  min-height: 100vh; /* so gradient fills screen, even if content is short. */
+  margin: 0; /* to remove default browser margins */
+  background: #e6f2f2;
+  color: #003c47;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif; /* modern, clean, highly readable */
+  line-height: 1.6; /* gives breathing room */
+}
+
+.hero {
+  position: relative;
+  color: #e6f2f2;
+  min-height: 80vh; /* big enough to feel intentiona; */
+  background-image: url(./images/background.jpg);
+  background-size: cover; /* preserves mood over completeness */
+  background-repeat: no-repeat;
+  background-position: center 60%; /* horizontally centered, but slightly pushed down so cup stays visible across screens */
+  display: flex;
+  align-items: center;
+  /* Vertically center the content */
+  box-shadow: 0 15px 40px #003c47;
+}
+
+/* Overlay for the background, to improve text readabilty, keep image visible, add depth */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.hero-content {
+  position: relative; /* ensures it sits above the overlay */
+  max-width: 420px; /* Keeps text readable and intimate */
+  margin-left: 10%; /* creates an offset- not centered, not on the edge */
+}
+
+.hero h1 {
+  font-size: clamp(
+    2.5rem,
+    5vw,
+    3.5rem
+  ); /* clamp() gives responsive typography without breakpoints */
+  margin-bottom: 1rem;
+}
+
+.hero .description {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* menu styling */
+.menu-items {
+  max-width: 1000px; /* limits line length for readability */
+  margin: 0 auto; /* centers the section */
+  padding: 4rem 1rem; /* gives breathing room */
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem; /* controls vertical spacing */
+  background: linear-gradient(180deg, #008080 0%, #00697c 50%, #00586a 100%);
+  background-size: 100% 200%; /* makes the gradient taller than the card */
+  background-position: 20% 0%; /* start with lighter part visible */
+  border-radius: 1rem; /* soft, friendly rounded corners */
+  padding: 1.5rem;
+  margin-bottom: 2rem; /* space between cards */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* subtle depth */
+  transition: box-shadow 0.3s ease, background-position 1.2s ease,
+    transform 0.7s ease; /* for hover interaction */
+  color: #e6f2f2;
+}
+
+.card:hover {
+  box-shadow: 0 10px 30px rgba(0, 60, 71, 0.35); /* deeper shadow on hover */
+  background-position: 100% 100%;
+  transform: translateY(-8px);
+}
+
+.card-container {
+  display: grid; /* enables CSS Grid */
+  grid-template-columns: repeat(2, 1fr); /* 2 columns */
+  grid-template-rows: repeat(3, auto); /* 3 rows, height adjusts to content */
+  gap: 2rem; /* space between cards */
+}
+
+.card .kafi {
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.5rem;
+  transition: letter-spacing 0.3s ease;
+}
+
+.card:hover .kafi {
+  letter-spacing: 0.04em;
+}
+
+.card:hover .price {
+  opacity: 1;
+}
+
+.card .price {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  opacity: 0.9; /* softer than heading */
+}
+
+.card .kafi-desc {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  opacity: 0.85;
+}
+
+.card-divider {
+  border: none;
+  height: 1px;
+  background: rgba(
+    230,
+    242,
+    242,
+    0.25
+  ); /* using card's text color family,but subtle for elegance */
+  margin: 1rem 0 1.25rem; /* spacing for reinforcing hierarchy */
+}
+
+.card-img {
+  width: 260px;
+  border-radius: 0.35rem;
+  object-fit: cover;
+  object-position: center;
+  height: 220px;
+  margin: 0 auto; /* centers the image in the card */
+  display: block;
+}
+
+.top-focus {
+  object-position: center 70%;
+}
+
+.focus-cup {
+  object-position: center 68%;
+}
